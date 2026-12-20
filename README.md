@@ -1,76 +1,85 @@
-## Portfólio de Romário Morais
+# 👨‍💻 Romário Morais | Portfólio de Projetos
 
-Bem-vindo ao meu portfólio!  
-Aqui você encontra uma seleção dos meus projetos desenvolvidos com foco em lógica de programação, automações, aplicações web e sistemas orientados a objetos.  
-Este espaço reflete minha evolução como profissional de TI e meu compromisso com o aprendizado contínuo.
+Olá! Seja bem-vindo ao meu portfólio.
 
-## Tecnologias Utilizadas
+Sou entusiasta de tecnologia e desenvolvo projetos para aprimorar minhas habilidades em **análise de dados, Python e desenvolvimento backend**. Aqui compartilho aplicações web, APIs, automações e exercícios de programação que mostram minha evolução prática.
 
-- **Python**: automações, manipulação de arquivos, lógica condicional;  
-- **Java**: programação orientada a objetos, aplicações de console;  
-- **PHP, HTML, CSS, JavaScript**: desenvolvimento web básico e dinâmico;  
-- **React, Vite, TailwindCSS**: aplicações modernas e responsivas;  
-- **Go (Golang), Gin, GORM**: APIs REST robustas e performáticas;  
+## 🌟 Projeto em destaque
 
-## Projetos em Python
+### 📊 População em Dados | Sertão Paraibano
 
-- [Cadastro de Alunos](https://github.com/romariomorais01/Cadastro-de-alunos-em-Python)  
-  Sistema para cadastrar alunos e turmas, com consulta de dados via terminal.  
-  **Como executar:** clone o repositório e execute com `python cadastro.py`.
+Dashboard interativo para comparar a população de **São João do Rio do Peixe, Cajazeiras e Sousa (PB)**, com dados do Censo 2022 e estimativas populacionais de 2026.
 
-- [Gerador de Senhas](https://github.com/romariomorais01/geradordesenha.git)  
-  Criador de senhas para redes sociais e/ou sites via terminal.  
-  **Como executar:** clone o repositório e execute com `python geradordesenha.py`.
+**Funcionalidades:**
+- Comparação populacional por município;
+- Cálculo de variação absoluta e percentual;
+- Gráficos interativos e filtros por município;
+- Visualização e exportação dos dados em CSV.
 
-- [Organizador de Tarefas](https://github.com/romariomorais01/Organizador-de-tarefas-em-Python-1)  
-  Gerenciador de tarefas simples com armazenamento em arquivo `.txt`.  
-  **Como executar:** clone o repositório e execute com `python organizador.py`.
+**Tecnologias:** Python, Pandas, Plotly e Streamlit.
 
-- [Identificador de Polígonos](https://github.com/romariomorais01/Identificando-poligonos-pelo-numero-de-lados)  
-  Script que identifica o tipo de polígono com base no número de lados.  
-  **Como executar:** clone o repositório e execute com `python poligonos.py`.
+🔗 **[Ver projeto no GitHub](https://github.com/romariomorais01/sertao-populacao)**
 
-- [Chatbot em Python](https://github.com/romariomorais01/chatbot)  
-  Chatbot simples que responde a cumprimentos e comandos básicos, incluindo saudação inicial baseada no horário do dia.  
-  **Como executar:** clone o repositório e execute com `python chatbot.py`.
+> **Nota metodológica:** os números de 2022 são censitários, enquanto os de 2026 são estimativas. A comparação não representa dois censos.
 
-## Projetos em Java
+## 🧰 Tecnologias e ferramentas
 
-- [Identificador de Gadgets](https://github.com/romariomorais01/Identificando-Gadget-em-java)  
-  Classifica dispositivos com base em características fornecidas.  
-  **Como executar:** compile com `javac` e execute com `java Main`.
+| Área | Tecnologias |
+| --- | --- |
+| Dados e automação | Python, Pandas, Plotly, Streamlit |
+| Backend e APIs | Go (Golang), Gin, GORM, PHP |
+| Frontend | HTML, CSS, JavaScript, React, Vite, Tailwind CSS |
+| Programação orientada a objetos | Java |
 
-- [Calculadora de Salário](https://github.com/romariomorais01/Calculadora-de-salario-em-java)  
-  Calcula salário líquido com base em descontos e horas trabalhadas.  
-  **Como executar:** compile com `javac` e execute com `java Calculadora`.
+## 🚀 Outros projetos
 
-- [Cálculo do valor pago de Energia](https://github.com/romariomorais01/Calculo-de-consumo-de-energia-em-java)  
-  Calcula o valor pago mensalmente em energia, de acordo com o consumo de cada equipamento.  
-  **Como executar:** compile com `javac` e execute com `java consumoenergia`.
+### 🔧 Aplicação full-stack
 
-## Projetos Web (PHP, HTML, CSS, JS)
+**Desafio Kanban Fullstack**  
+Sistema de gerenciamento de tarefas com criação, edição, exclusão e visualização por status.  
+**Tecnologias:** React, Vite, Tailwind CSS, Go, Gin e GORM.  
+**Execução local:** frontend: `cd src && npm install && npm run dev`; backend: `cd backend && go run main.go`.
 
-- [Páginas Web](https://github.com/romariomorais01/Projetos-de-Paginas)  
-  Conjunto de páginas desenvolvidas com PHP, HTML, CSS e JavaScript.  
-  **Como executar:** hospede os arquivos em um servidor local (ex: XAMPP) e acesse via navegador.
+### 🐍 Python: lógica e automação
 
-- [Captura de Leads](https://github.com/romariomorais01/Captura-de-Leads-simples)
-  Página simples de captura de leads desenvolvida em HTML, CSS e JavaScript. O formulário coleta nome, e-mail e telefone e envia os dados diretamente para um número de WhatsApp. Projeto criado para portfólio, com design moderno, responsivo e interativo.
-  **Tecnologias:** Html, CSS e Javascript.
+| Projeto | Descrição | Execução |
+| --- | --- | --- |
+| Cadastro de Alunos | Cadastro de alunos e turmas com consulta pelo terminal. | `python cadastro.py` |
+| Gerador de Senhas | Geração de senhas para uso em sites e serviços. | `python geradordesenha.py` |
+| Organizador de Tarefas | Gerenciamento simples de tarefas com armazenamento em `.txt`. | `python organizador.py` |
+| Identificador de Polígonos | Identifica polígonos pelo número de lados. | `python poligonos.py` |
+| Chatbot em Python | Responde a cumprimentos e comandos básicos, com saudação conforme o horário. | `python chatbot.py` |
 
-## Projeto Fullstack
+### ☕ Java: programação orientada a objetos
 
-- [Desafio Kanban Fullstack](https://github.com/romariomorais01/Desafio-Kanban-Fullstack)  
-  Sistema Kanban com frontend em React e backend em Go. Permite criar, editar, excluir e visualizar tarefas organizadas por status.  
-  **Tecnologias:** React, Vite, TailwindCSS, Go, Gin, GORM  
-  **Como executar:**  
-  - Frontend: `cd src && npm install && npm run dev`  
-  - Backend: `cd backend && go run main.go`
+| Projeto | Descrição | Execução |
+| --- | --- | --- |
+| Identificador de Gadgets | Classifica dispositivos a partir de características informadas. | Compilar com `javac` e executar com `java Main` |
+| Calculadora de Salário | Calcula salário líquido considerando descontos e horas trabalhadas. | Compilar com `javac` e executar com `java Calculadora` |
+| Cálculo do Valor Pago de Energia | Estima o gasto mensal de energia conforme o consumo dos equipamentos. | Compilar com `javac` e executar com `java consumoenergia` |
+
+### 🌐 Desenvolvimento web
+
+**Páginas Web**  
+Conjunto de páginas desenvolvidas com PHP, HTML, CSS e JavaScript.  
+**Execução local:** hospedar em servidor local, como XAMPP, e acessar pelo navegador.
+
+**Captura de Leads**  
+Página responsiva com formulário de nome, e-mail e telefone e encaminhamento das informações para WhatsApp.  
+**Tecnologias:** HTML, CSS e JavaScript.
+
+## 🎯 Áreas de interesse
+
+- Análise e visualização de dados;
+- Desenvolvimento backend e APIs;
+- Soluções tecnológicas para problemas reais.
 
 ## 📬 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/romariomorais30/)  
-- [GitHub](https://github.com/romariomorais01)  
-- E-mail: romariomorais5@gmail.com  
+- **GitHub:** [romariomorais01](https://github.com/romariomorais01)
+- **E-mail:** [romariomorais5@gmail.com](mailto:romariomorais5@gmail.com)
+- **LinkedIn:** adicione aqui o link do seu perfil.
 
-Sinta-se à vontade para explorar os projetos, acompanhar minha evolução ou entrar em contato!
+---
+
+*Obrigado pela visita! Este portfólio acompanha minha evolução e meus projetos de aprendizado.*
